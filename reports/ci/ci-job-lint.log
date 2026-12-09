@@ -1,0 +1,207 @@
+﻿2026-12-09T16:09:34.6530285Z Current runner version: '2.338.2'
+2026-12-09T16:09:34.6569576Z ##[group]Runner Image Provisioner
+2026-12-09T16:09:34.6570942Z Hosted Compute Agent
+2026-12-09T16:09:34.6572228Z Version: 20261111.635
+2026-12-09T16:09:34.6573424Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-09T16:09:34.6575089Z Build Date: 2026-11-11T01:49:01Z
+2026-12-09T16:09:34.6576673Z Worker ID: {a4d36f81-a2dc-4c98-bb0d-9e4c3d98760b}
+2026-12-09T16:09:34.6577992Z Region: centralus
+2026-12-09T16:09:34.6579217Z Cloud: Azure
+2026-12-09T16:09:34.6580254Z ##[endgroup]
+2026-12-09T16:09:34.6582943Z ##[group]Operating System
+2026-12-09T16:09:34.6584114Z Ubuntu
+2026-12-09T16:09:34.6585121Z 22.04.5
+2026-12-09T16:09:34.6586255Z LTS
+2026-12-09T16:09:34.6587505Z ##[endgroup]
+2026-12-09T16:09:34.6588714Z ##[group]Runner Image
+2026-12-09T16:09:34.6589905Z Image: ubuntu-22.04
+2026-12-09T16:09:34.6591048Z Version: 20261129.378.1
+2026-12-09T16:09:34.6593492Z Included Software: https://github.com/actions/runner-images/blob/ubuntu22/20261129.378/images/ubuntu/Ubuntu2204-Readme.md
+2026-12-09T16:09:34.6596731Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu22%2F20261129.378
+2026-12-09T16:09:34.6598660Z ##[endgroup]
+2026-12-09T16:09:34.6601375Z ##[group]GITHUB_TOKEN Permissions
+2026-12-09T16:09:34.6604697Z Contents: read
+2026-12-09T16:09:34.6605730Z Metadata: read
+2026-12-09T16:09:34.6607100Z Packages: read
+2026-12-09T16:09:34.6608149Z ##[endgroup]
+2026-12-09T16:09:34.6611104Z Secret source: Actions
+2026-12-09T16:09:34.6612992Z Cache mode: write
+2026-12-09T16:09:34.6614393Z Prepare workflow directory
+2026-12-09T16:09:34.7057324Z Prepare all required actions
+2026-12-09T16:09:34.7161402Z Getting action download info
+2026-12-09T16:09:35.0624457Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-09T16:09:35.1595130Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-12-09T16:09:35.3601210Z Complete job name: lint
+2026-12-09T16:09:35.4539162Z ##[group]Run actions/checkout@v4
+2026-12-09T16:09:35.4540149Z with:
+2026-12-09T16:09:35.4540745Z   repository: liaoyuqing/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:35.4545214Z   token: ***
+2026-12-09T16:09:35.4545696Z   ssh-strict: true
+2026-12-09T16:09:35.4546191Z   ssh-user: git
+2026-12-09T16:09:35.4546855Z   persist-credentials: true
+2026-12-09T16:09:35.4547402Z   clean: true
+2026-12-09T16:09:35.4547890Z   sparse-checkout-cone-mode: true
+2026-12-09T16:09:35.4548468Z   fetch-depth: 1
+2026-12-09T16:09:35.4548960Z   fetch-tags: false
+2026-12-09T16:09:35.4549456Z   show-progress: true
+2026-12-09T16:09:35.4549965Z   lfs: false
+2026-12-09T16:09:35.4550413Z   submodules: false
+2026-12-09T16:09:35.4550908Z   set-safe-directory: true
+2026-12-09T16:09:35.4551465Z   allow-unsafe-pr-checkout: false
+2026-12-09T16:09:35.4552286Z env:
+2026-12-09T16:09:35.4552770Z   NEXT_TELEMETRY_DISABLED: 1
+2026-12-09T16:09:35.4553483Z   NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+2026-12-09T16:09:35.4554299Z ##[endgroup]
+2026-12-09T16:09:35.7117610Z Syncing repository: liaoyuqing/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:35.7121304Z ##[group]Getting Git version info
+2026-12-09T16:09:35.7123454Z Working directory is '/home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold'
+2026-12-09T16:09:35.7134872Z [command]/usr/bin/git version
+2026-12-09T16:09:35.7258707Z git version 2.56.1
+2026-12-09T16:09:35.7275619Z ##[endgroup]
+2026-12-09T16:09:35.7294184Z Temporarily overriding HOME='/home/runner/work/_temp/e480a704-b75a-40db-946b-6e8f4137110d' before making global git config changes
+2026-12-09T16:09:35.7297792Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T16:09:35.7303661Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:35.7357602Z Deleting the contents of '/home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold'
+2026-12-09T16:09:35.7365718Z ##[group]Initializing the repository
+2026-12-09T16:09:35.7379505Z [command]/usr/bin/git init /home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:35.7509846Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-09T16:09:35.7511837Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-09T16:09:35.7513534Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-09T16:09:35.7514408Z hint: call:
+2026-12-09T16:09:35.7514855Z hint:
+2026-12-09T16:09:35.7515867Z hint: 	git config --global init.defaultBranch <name>
+2026-12-09T16:09:35.7517364Z hint:
+2026-12-09T16:09:35.7518099Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-09T16:09:35.7519137Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-09T16:09:35.7519956Z hint:
+2026-12-09T16:09:35.7520481Z hint: 	git branch -m <name>
+2026-12-09T16:09:35.7521034Z hint:
+2026-12-09T16:09:35.7521731Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-09T16:09:35.7523169Z Initialized empty Git repository in /home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold/.git/
+2026-12-09T16:09:35.7525999Z [command]/usr/bin/git remote add origin https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:35.7581264Z ##[endgroup]
+2026-12-09T16:09:35.7582164Z ##[group]Disabling automatic garbage collection
+2026-12-09T16:09:35.7582925Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-09T16:09:35.7615145Z ##[endgroup]
+2026-12-09T16:09:35.7615965Z ##[group]Setting up auth
+2026-12-09T16:09:35.7628476Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T16:09:35.7668218Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T16:09:35.8139071Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T16:09:35.8200990Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T16:09:35.8468716Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T16:09:35.8512306Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T16:09:35.8799152Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-09T16:09:35.8847197Z ##[endgroup]
+2026-12-09T16:09:35.8848159Z ##[group]Fetching the repository
+2026-12-09T16:09:35.8857354Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +35013795975620b0b31053ee6ee18a5e0aab0e28:refs/remotes/origin/main
+2026-12-09T16:09:36.4130872Z From https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold
+2026-12-09T16:09:36.4133373Z  * [new ref]         35013795975620b0b31053ee6ee18a5e0aab0e28 -> origin/main
+2026-12-09T16:09:36.4144927Z ##[endgroup]
+2026-12-09T16:09:36.4146079Z ##[group]Determining the checkout info
+2026-12-09T16:09:36.4147844Z ##[endgroup]
+2026-12-09T16:09:36.4153375Z [command]/usr/bin/git sparse-checkout disable
+2026-12-09T16:09:36.4209522Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-09T16:09:36.4251694Z ##[group]Checking out the ref
+2026-12-09T16:09:36.4255462Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-09T16:09:36.4409168Z Switched to a new branch 'main'
+2026-12-09T16:09:36.4411083Z branch 'main' set up to track 'origin/main'.
+2026-12-09T16:09:36.4421000Z ##[endgroup]
+2026-12-09T16:09:36.4468496Z [command]/usr/bin/git log -1 --format=%H
+2026-12-09T16:09:36.4501331Z 35013795975620b0b31053ee6ee18a5e0aab0e28
+2026-12-09T16:09:36.4905952Z ##[group]Run actions/setup-node@v4
+2026-12-09T16:09:36.4907348Z with:
+2026-12-09T16:09:36.4908227Z   node-version: 20
+2026-12-09T16:09:36.4909172Z   cache: npm
+2026-12-09T16:09:36.4910072Z   always-auth: false
+2026-12-09T16:09:36.4911047Z   check-latest: false
+2026-12-09T16:09:36.4922261Z   token: ***
+2026-12-09T16:09:36.4923127Z env:
+2026-12-09T16:09:36.4923994Z   NEXT_TELEMETRY_DISABLED: 1
+2026-12-09T16:09:36.4925449Z   NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+2026-12-09T16:09:36.4927139Z ##[endgroup]
+2026-12-09T16:09:36.6548825Z Attempting to download 20...
+2026-12-09T16:09:36.6698571Z (node:2205) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T16:09:36.6703949Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T16:09:37.5252833Z Acquiring 20.20.2 - x64 from https://github.com/actions/node-versions/releases/download/20.20.2-23521894959/node-20.20.2-linux-x64.tar.gz
+2026-12-09T16:09:38.1178347Z Extracting ...
+2026-12-09T16:09:38.1298150Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/8b8ebb8c-1abe-405a-87d0-ec51b2c9c708 -f /home/runner/work/_temp/499f9c54-3c6c-41ee-8db9-3651936e7450
+2026-12-09T16:09:39.1745731Z Adding to the cache ...
+2026-12-09T16:09:40.8253441Z ##[group]Environment details
+2026-12-09T16:09:41.0773819Z node: v20.20.2
+2026-12-09T16:09:41.0774296Z npm: 10.8.2
+2026-12-09T16:09:41.0774855Z yarn: 1.22.22
+2026-12-09T16:09:41.0775648Z ##[endgroup]
+2026-12-09T16:09:41.0800572Z [command]/opt/hostedtoolcache/node/20.20.2/x64/bin/npm config get cache
+2026-12-09T16:09:41.1878958Z /home/runner/.npm
+2026-12-09T16:09:41.3416486Z npm cache is not found
+2026-12-09T16:09:41.3624859Z ##[group]Run npm ci
+2026-12-09T16:09:41.3625181Z [36;1mnpm ci[0m
+2026-12-09T16:09:41.3865661Z shell: /usr/bin/bash -e {0}
+2026-12-09T16:09:41.3866077Z env:
+2026-12-09T16:09:41.3866631Z   NEXT_TELEMETRY_DISABLED: 1
+2026-12-09T16:09:41.3867106Z   NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+2026-12-09T16:09:41.3867584Z ##[endgroup]
+2026-12-09T16:09:48.4774020Z npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+2026-12-09T16:09:58.4040290Z npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+2026-12-09T16:10:01.6020940Z npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
+2026-12-09T16:10:01.7499967Z npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+2026-12-09T16:10:01.8209604Z npm warn deprecated glob@7.2.3: Glob versions prior to v9 are no longer supported
+2026-12-09T16:10:01.9368049Z npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
+2026-12-09T16:10:05.4802120Z 
+2026-12-09T16:10:05.4802931Z added 374 packages, and audited 375 packages in 24s
+2026-12-09T16:10:05.4803437Z 
+2026-12-09T16:10:05.4803740Z 156 packages are looking for funding
+2026-12-09T16:10:05.4804217Z   run `npm fund` for details
+2026-12-09T16:10:05.7500550Z 
+2026-12-09T16:10:05.7501574Z 16 vulnerabilities (8 moderate, 5 high, 3 critical)
+2026-12-09T16:10:05.7502096Z 
+2026-12-09T16:10:05.7505891Z To address all issues (including breaking changes), run:
+2026-12-09T16:10:05.7506743Z   npm audit fix --force
+2026-12-09T16:10:05.7507009Z 
+2026-12-09T16:10:05.7526688Z Run `npm audit` for details.
+2026-12-09T16:10:05.7920108Z ##[group]Run npm run lint
+2026-12-09T16:10:05.7920444Z [36;1mnpm run lint[0m
+2026-12-09T16:10:05.7983622Z shell: /usr/bin/bash -e {0}
+2026-12-09T16:10:05.7983931Z env:
+2026-12-09T16:10:05.7984181Z   NEXT_TELEMETRY_DISABLED: 1
+2026-12-09T16:10:05.7984604Z   NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+2026-12-09T16:10:05.7985251Z ##[endgroup]
+2026-12-09T16:10:05.9225340Z 
+2026-12-09T16:10:05.9226047Z > site-web@0.1.0 lint
+2026-12-09T16:10:05.9227231Z > next lint --max-warnings=0 && prettier --check "**/*.{ts,tsx,json,md,css}"
+2026-12-09T16:10:05.9227699Z 
+2026-12-09T16:10:07.6830365Z ✔ No ESLint warnings or errors
+2026-12-09T16:10:07.7860433Z Checking formatting...
+2026-12-09T16:10:08.4888802Z All matched files use Prettier code style!
+2026-12-09T16:10:08.5091286Z ##[group]Run npm run typecheck
+2026-12-09T16:10:08.5091637Z [36;1mnpm run typecheck[0m
+2026-12-09T16:10:08.5150992Z shell: /usr/bin/bash -e {0}
+2026-12-09T16:10:08.5151278Z env:
+2026-12-09T16:10:08.5151510Z   NEXT_TELEMETRY_DISABLED: 1
+2026-12-09T16:10:08.5151904Z   NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+2026-12-09T16:10:08.5152313Z ##[endgroup]
+2026-12-09T16:10:08.6336493Z 
+2026-12-09T16:10:08.6337342Z > site-web@0.1.0 typecheck
+2026-12-09T16:10:08.6338104Z > tsc --noEmit
+2026-12-09T16:10:08.6338489Z 
+2026-12-09T16:10:11.0936576Z Post job cleanup.
+2026-12-09T16:10:11.2282040Z (node:2341) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-09T16:10:11.2283139Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-09T16:10:11.2536682Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold --files-from manifest.txt --use-compress-program zstdmt
+2026-12-09T16:10:11.8208866Z Failed to save: Unable to reserve cache with key node-cache-Linux-x64-npm-0e4694cb3a5638047725a875331d63635b57f51a5dd3da59f79f66fc84abb20c, another job may be creating this cache.
+2026-12-09T16:10:11.8590349Z Post job cleanup.
+2026-12-09T16:10:11.9513647Z [command]/usr/bin/git version
+2026-12-09T16:10:11.9561197Z git version 2.56.1
+2026-12-09T16:10:11.9601678Z Temporarily overriding HOME='/home/runner/work/_temp/6139ee9e-716c-4881-8114-b1bf0e27fef6' before making global git config changes
+2026-12-09T16:10:11.9603301Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-09T16:10:11.9608922Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/clawhunt-3018-site-web-scaffold/clawhunt-3018-site-web-scaffold
+2026-12-09T16:10:11.9654373Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-09T16:10:11.9695482Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-09T16:10:12.0069489Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-09T16:10:12.0118099Z http.https://github.com/.extraheader
+2026-12-09T16:10:12.0151482Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-09T16:10:12.0214784Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-09T16:10:12.0627862Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-09T16:10:12.0673587Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-09T16:10:12.1103735Z Cleaning up orphan processes
+2026-12-09T16:10:12.1510244Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

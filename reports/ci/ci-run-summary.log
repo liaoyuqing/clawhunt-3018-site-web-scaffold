@@ -1,0 +1,30 @@
+# CI run 记录（liaoyuqing/clawhunt-3018-site-web-scaffold）
+
+run_url: https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold/actions/runs/48345420926
+run_id: 48345420926
+event: push  branch: main  sha: 35013795975620b0b31053ee6ee18a5e0aab0e28
+status: completed  conclusion: success
+created_at: 2026-12-09T16:09:29Z  updated_at: 2026-12-09T16:10:18Z
+run_started_at: 2026-12-09T16:09:29Z
+
+| job | status | conclusion | started | completed | steps |
+| --- | --- | --- | --- | --- | --- |
+| build | completed | success | 2026-12-09T16:09:33Z | 2026-12-09T16:10:17Z | Set up job=success; Run actions/checkout@v4=success; Run actions/setup-node@v4=success; install=success; next build=success; 断言构建产物包含 11 条路由=success; 断言缺失环境变量时构建失败=success; Post Run actions/setup-node@v4=success; Post Run actions/checkout@v4=success; Complete job=success |
+| lint | completed | success | 2026-12-09T16:09:33Z | 2026-12-09T16:10:16Z | Set up job=success; Run actions/checkout@v4=success; Run actions/setup-node@v4=success; install=success; eslint=success; typecheck=success; Post Run actions/setup-node@v4=success; Post Run actions/checkout@v4=success; Complete job=success |
+| test | completed | success | 2026-12-09T16:09:33Z | 2026-12-09T16:10:13Z | Set up job=success; Run actions/checkout@v4=success; Run actions/setup-node@v4=success; install=success; vitest=success; Post Run actions/setup-node@v4=success; Post Run actions/checkout@v4=success; Complete job=success |
+
+## job build 日志（20636 字节）→ ci-job-build.log
+  2026-12-09T16:10:05.8983086Z  ✓ Compiled successfully
+  2026-12-09T16:10:09.1125806Z    Generating static pages (0/18) ...
+  2026-12-09T16:10:13.2465083Z ##[group]Run node scripts/assert-build-output.mjs
+  2026-12-09T16:10:13.7707954Z [ac3] EXIT=1  耗时=0.4s
+
+## job lint 日志（16258 字节）→ ci-job-lint.log
+  2026-12-09T16:10:07.6830365Z ✔ No ESLint warnings or errors
+
+## job test 日志（17754 字节）→ ci-job-test.log
+  2026-12-09T16:10:01.4693985Z  Test Files  5 passed (5)
+
+## 结论
+三个 job（lint / test / build）结论: build=success, lint=success, test=success
+整体 run 结论: success

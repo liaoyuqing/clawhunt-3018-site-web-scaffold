@@ -1,5 +1,5 @@
 $ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\scripts\check-build-fails-without-env.mjs
-[ac3] EXIT=1  耗时=1.2s
+[ac3] EXIT=1  耗时=1.0s
 [ac3] 错误包含变量名 NEXT_PUBLIC_SITE_API_BASE: true
 [ac3] 包含「构建中止」标记: true
 [ac3] 命中行: Error: [site-web] 构建中止：必需环境变量 NEXT_PUBLIC_SITE_API_BASE 未设置或为空。请在 .env.local 或 CI secrets 中设置，例如 NEXT_PUBLIC_SITE_API_BASE=https://site-api.example.internal 。

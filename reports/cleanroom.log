@@ -1,0 +1,32 @@
+﻿# clean-room: repo content only (no node_modules/.next), 2026-12-10T00:23:27.2527032+08:00, node v26.13.1, npm 11.20.0
+# [1] npm ci                EXIT=0  secs=86.4
+# [2] npm test              EXIT=0  secs=12.5
+
+ Test Files  5 passed (5)
+      Tests  29 passed (29)
+   Duration  8.60s (transform 319ms, setup 0ms, collect 452ms, tests 72ms, environment 1ms, prepare 857ms)
+
+
+# [3] npm run lint          EXIT=0  secs=6.9
+
+> next lint --max-warnings=0 && prettier --check "**/*.{ts,tsx,json,md,css}"
+✔ No ESLint warnings or errors
+All matched files use Prettier code style!
+
+
+# [4] npm run build         EXIT=0  secs=147.8
+
+ ✓ Compiled successfully
+   Generating static pages (0/18) ...
+   Generating static pages (4/18) 
+   Generating static pages (8/18) 
+   Generating static pages (13/18) 
+ ✓ Generating static pages (18/18)
++ First Load JS shared by all            87.1 kB
+
+
+# [5] npm run build (no env) EXIT=1  (expected 1)
+
+Error: [site-web] 构建中止：必需环境变量 NEXT_PUBLIC_SITE_API_BASE 未设置或为空。请在 .env.local 或 CI secrets 中设置，例如 NEXT_PUBLIC_SITE_API_B
+
+
