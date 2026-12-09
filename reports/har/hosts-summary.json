@@ -1,0 +1,129 @@
+{
+  "base": "http://127.0.0.1:3210",
+  "capturedAt": "2026-12-09T16:02:48.659Z",
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "status": 200,
+      "har": "reports/har/har-home.har",
+      "entries": 24,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "status": 200,
+      "har": "reports/har/har-about.har",
+      "entries": 22,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "spaces",
+      "path": "/spaces",
+      "status": 200,
+      "har": "reports/har/har-spaces.har",
+      "entries": 25,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "space-detail",
+      "path": "/spaces/cyan-isle-hub",
+      "status": 200,
+      "har": "reports/har/har-space-detail.har",
+      "entries": 23,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "events",
+      "path": "/events",
+      "status": 200,
+      "har": "reports/har/har-events.har",
+      "entries": 27,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "event-detail",
+      "path": "/events/evt-2026-0312",
+      "status": 200,
+      "har": "reports/har/har-event-detail.har",
+      "entries": 23,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "industries",
+      "path": "/industries",
+      "status": 200,
+      "har": "reports/har/har-industries.har",
+      "entries": 22,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "visit",
+      "path": "/visit",
+      "status": 200,
+      "har": "reports/har/har-visit.har",
+      "entries": 23,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "join",
+      "path": "/join",
+      "status": 200,
+      "har": "reports/har/har-join.har",
+      "entries": 22,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "privacy",
+      "path": "/privacy",
+      "status": 200,
+      "har": "reports/har/har-privacy.har",
+      "entries": 22,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "server-error",
+      "path": "/error-preview",
+      "status": 200,
+      "har": "reports/har/har-server-error.har",
+      "entries": 23,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    },
+    {
+      "id": "not-found",
+      "path": "/no-such-route-probe",
+      "status": 404,
+      "har": "reports/har/har-not-found.har",
+      "entries": 23,
+      "hosts": [
+        "127.0.0.1"
+      ]
+    }
+  ],
+  "hosts": [
+    "127.0.0.1"
+  ]
+}

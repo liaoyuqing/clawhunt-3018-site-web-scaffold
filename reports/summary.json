@@ -1,0 +1,64 @@
+{
+  "capturedAt": "2026-12-09T16:02:52.801Z",
+  "node": "v26.13.1",
+  "platform": "win32 x64",
+  "criteria": [
+    {
+      "ac": "AC1",
+      "name": "npm run build",
+      "command": "next build（NEXT_PUBLIC_SITE_API_BASE=https://site-api.example.internal）",
+      "exit": 0,
+      "log": "reports/ac1-build.log",
+      "note": "构建成功，18 个静态页 / 15 条 prerender 路由"
+    },
+    {
+      "ac": "AC1",
+      "name": "12 条路由 HTTP 检查",
+      "command": "node scripts/verify-routes.mjs",
+      "exit": 0,
+      "log": "reports/ac1-routes.log",
+      "note": "11 条占位页 200，自定义 404 返回 404"
+    },
+    {
+      "ac": "AC1",
+      "name": "占位页截图",
+      "command": "node scripts/screenshots.mjs",
+      "exit": 0,
+      "log": "reports/ac1-screenshots.log",
+      "note": "12 张 PNG（11 路由 + 404）写入 reports/screenshots"
+    },
+    {
+      "ac": "AC2",
+      "name": "以本地接口桩地址重建",
+      "command": "next build（NEXT_PUBLIC_SITE_API_BASE=http://127.0.0.1:3211）",
+      "exit": 0,
+      "log": "reports/ac2-build.log",
+      "note": "重建后 bundle 内的接口地址与 HAR 录制环境一致"
+    },
+    {
+      "ac": "AC2",
+      "name": "HAR 录制",
+      "command": "node scripts/capture-har.mjs（12 个页面）",
+      "exit": 0,
+      "log": "reports/ac2-capture.log",
+      "note": "recordHar 逐页输出到 reports/har/"
+    },
+    {
+      "ac": "AC2",
+      "name": "HAR host 白名单校验",
+      "command": "node scripts/validate-har.mjs",
+      "exit": 0,
+      "log": "reports/ac2-har-check.log",
+      "note": "全部请求 host 仅 127.0.0.1，境外请求 0 条"
+    },
+    {
+      "ac": "AC3",
+      "name": "缺环境变量时构建失败",
+      "command": "node scripts/check-build-fails-without-env.mjs",
+      "exit": 0,
+      "log": "reports/ac3-build-without-env.log",
+      "note": "构建 EXIT=1，stderr 含 NEXT_PUBLIC_SITE_API_BASE"
+    }
+  ],
+  "allPassed": true
+}

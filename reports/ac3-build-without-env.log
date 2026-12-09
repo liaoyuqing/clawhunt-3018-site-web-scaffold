@@ -1,0 +1,19 @@
+# 命令: (unset NEXT_PUBLIC_SITE_API_BASE) node node_modules/next/dist/bin/next build
+# 退出码: 1
+# 耗时: 1.2s
+----- stdout -----
+
+----- stderr -----
+ ⨯ Failed to load next.config.mjs, see more info here https://nextjs.org/docs/messages/next-config-error
+
+> Build error occurred
+Error: [site-web] 构建中止：必需环境变量 NEXT_PUBLIC_SITE_API_BASE 未设置或为空。请在 .env.local 或 CI secrets 中设置，例如 NEXT_PUBLIC_SITE_API_BASE=https://site-api.example.internal 。
+    at assertSiteApiBase (file:///E:/AI%E6%8E%A5%E5%8D%95/Clawhunt-5/delivery/work/3018/site-web/next.config.mjs:15:11)
+    at file:///E:/AI%E6%8E%A5%E5%8D%95/Clawhunt-5/delivery/work/3018/site-web/next.config.mjs:48:5
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async loadConfig (E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\server\config.js:711:36)
+    at async Span.traceAsyncFn (E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\trace\trace.js:154:20)
+    at async E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\build\index.js:370:28
+    at async Span.traceAsyncFn (E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\trace\trace.js:154:20)
+    at async build (E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\build\index.js:364:9)

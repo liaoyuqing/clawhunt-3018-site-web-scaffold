@@ -1,0 +1,30 @@
+{
+  "site": "cyan-isle",
+  "updatedAt": "2026-03-01",
+  "items": [
+    {
+      "slug": "advanced-manufacturing",
+      "name": "先进制造",
+      "memberCount": 34,
+      "note": "装备、零部件与工业软件"
+    },
+    {
+      "slug": "digital-content",
+      "name": "数字内容",
+      "memberCount": 27,
+      "note": "内容制作、设计与发行"
+    },
+    {
+      "slug": "green-energy",
+      "name": "绿色能源",
+      "memberCount": 21,
+      "note": "储能、节能服务与检测"
+    },
+    {
+      "slug": "professional-service",
+      "name": "专业服务",
+      "memberCount": 18,
+      "note": "法务、财税与知识产权"
+    }
+  ]
+}

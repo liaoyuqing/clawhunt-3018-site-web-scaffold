@@ -1,0 +1,16 @@
+$ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\scripts\capture-har.mjs
+[har] home           200  entries= 24  hosts=127.0.0.1
+[har] about          200  entries= 22  hosts=127.0.0.1
+[har] spaces         200  entries= 25  hosts=127.0.0.1
+[har] space-detail   200  entries= 23  hosts=127.0.0.1
+[har] events         200  entries= 27  hosts=127.0.0.1
+[har] event-detail   200  entries= 23  hosts=127.0.0.1
+[har] industries     200  entries= 22  hosts=127.0.0.1
+[har] visit          200  entries= 23  hosts=127.0.0.1
+[har] join           200  entries= 22  hosts=127.0.0.1
+[har] privacy        200  entries= 22  hosts=127.0.0.1
+[har] server-error   200  entries= 23  hosts=127.0.0.1
+[har] not-found      404  entries= 23  hosts=127.0.0.1
+[har] 12 个页面，汇总 host: 127.0.0.1
+
+EXIT=0

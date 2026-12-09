@@ -1,0 +1,31 @@
+{
+  "routes": [
+    { "id": "home", "path": "/", "label": "首页", "kind": "page" },
+    { "id": "about", "path": "/about", "label": "关于", "kind": "page" },
+    { "id": "spaces", "path": "/spaces", "label": "空间", "kind": "page" },
+    {
+      "id": "space-detail",
+      "path": "/spaces/[slug]",
+      "sample": "/spaces/cyan-isle-hub",
+      "label": "空间详情",
+      "kind": "page"
+    },
+    { "id": "events", "path": "/events", "label": "活动", "kind": "page" },
+    {
+      "id": "event-detail",
+      "path": "/events/[id]",
+      "sample": "/events/evt-2026-0312",
+      "label": "活动详情",
+      "kind": "page"
+    },
+    { "id": "industries", "path": "/industries", "label": "产业", "kind": "page" },
+    { "id": "visit", "path": "/visit", "label": "预约到访", "kind": "page" },
+    { "id": "join", "path": "/join", "label": "入会申请", "kind": "page" },
+    { "id": "privacy", "path": "/privacy", "label": "隐私说明", "kind": "page" },
+    { "id": "server-error", "path": "/error-preview", "label": "服务异常页", "kind": "page" }
+  ],
+  "errorPages": [
+    { "id": "not-found", "file": "app/not-found.tsx", "sample": "/no-such-route-probe" },
+    { "id": "server-error", "file": "app/error.tsx", "sample": "/error-preview" }
+  ]
+}

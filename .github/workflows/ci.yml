@@ -1,0 +1,69 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# 三个 job 分别对应验收标准里的 lint / test / build，互不依赖，任一失败即整体红。
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  # 构建期必需变量。CI 用不可路由的示例域名，只作为构建期内联常量，不会发起真实请求。
+  NEXT_PUBLIC_SITE_API_BASE: https://site-api.example.internal
+
+jobs:
+  lint:
+    name: lint
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: eslint
+        run: npm run lint
+      - name: typecheck
+        run: npm run typecheck
+
+  test:
+    name: test
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: vitest
+        run: npm test
+
+  build:
+    name: build
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: install
+        run: npm ci
+      - name: next build
+        run: npm run build
+      - name: 断言构建产物包含 11 条路由
+        run: node scripts/assert-build-output.mjs
+      - name: 断言缺失环境变量时构建失败
+        env:
+          NEXT_PUBLIC_SITE_API_BASE: ''
+        run: node scripts/check-build-fails-without-env.mjs

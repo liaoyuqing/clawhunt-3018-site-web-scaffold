@@ -1,0 +1,19 @@
+$ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\scripts\verify-routes.mjs
+# 目标: http://127.0.0.1:3210
+# 序号  路由                        状态  期望  H1
+ 1    /                         200   200   OK   把场地，做成一张可被检索的产业网络  | title=首页
+ 2    /about                    200   200   OK   从场地运营方，到产业资源连接平台  | title=关于 · 青屿汇 · 会员空间平台
+ 3    /spaces                   200   200   OK   空间与场地  | title=空间 · 青屿汇 · 会员空间平台
+ 4    /spaces/cyan-isle-hub     200   200   OK   青屿汇 · 主空间  | title=青屿汇 · 主空间 · 青屿汇 · 会员空间平台
+ 5    /events                   200   200   OK   活动与对接会  | title=活动 · 青屿汇 · 会员空间平台
+ 6    /events/evt-2026-0312     200   200   OK   产业链上下游对接日（示例）  | title=产业链上下游对接日（示例） · 青屿汇 · 会员空间平台
+ 7    /industries               200   200   OK   按行业聚合的会员网络  | title=产业 · 青屿汇 · 会员空间平台
+ 8    /visit                    200   200   OK   预约一次空间参观  | title=预约到访 · 青屿汇 · 会员空间平台
+ 9    /join                     200   200   OK   申请成为会员企业  | title=入会申请 · 青屿汇 · 会员空间平台
+10    /privacy                  200   200   OK   我们如何处理你的数据  | title=隐私说明 · 青屿汇 · 会员空间平台
+11    /error-preview            200   200   OK   这个页面暂时没能加载  | title=服务异常页 · 青屿汇 · 会员空间平台
+12    /no-such-route-probe      404   404   OK   没有找到这个页面  | title=页面不存在 · 青屿汇 · 会员空间平台
+
+结论 PASS：12 个路由全部按期望返回
+
+EXIT=0

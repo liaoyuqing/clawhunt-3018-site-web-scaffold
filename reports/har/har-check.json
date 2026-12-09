@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-09T16:02:49.099Z",
+  "dir": "reports/har",
+  "harFiles": 12,
+  "requests": 279,
+  "allowedHosts": [
+    "127.0.0.1",
+    "localhost"
+  ],
+  "hosts": [
+    {
+      "host": "127.0.0.1",
+      "count": 279
+    }
+  ],
+  "foreignRequests": 0,
+  "offences": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,25 @@
+# 命令: node scripts/verify-ac2.mjs
+## 1/4 以本地接口桩地址重建产物 (NEXT_PUBLIC_SITE_API_BASE=http://127.0.0.1:3211)
+   next build EXIT=0
+## 2/4 启动本地接口桩与站点（127.0.0.1:3211 / :3210）
+   接口桩就绪=true  站点就绪=true
+## 3/4 录制 HAR（Playwright recordHar，逐页一个文件）
+   [har] home           200  entries= 24  hosts=127.0.0.1
+   [har] about          200  entries= 22  hosts=127.0.0.1
+   [har] spaces         200  entries= 25  hosts=127.0.0.1
+   [har] space-detail   200  entries= 23  hosts=127.0.0.1
+   [har] events         200  entries= 27  hosts=127.0.0.1
+   [har] event-detail   200  entries= 23  hosts=127.0.0.1
+   [har] industries     200  entries= 22  hosts=127.0.0.1
+   [har] visit          200  entries= 23  hosts=127.0.0.1
+   [har] join           200  entries= 22  hosts=127.0.0.1
+   [har] privacy        200  entries= 22  hosts=127.0.0.1
+   [har] server-error   200  entries= 23  hosts=127.0.0.1
+   [har] not-found      404  entries= 23  hosts=127.0.0.1
+   [har] 12 个页面，汇总 host: 127.0.0.1
+## 4/4 校验 HAR 的 host 白名单
+   [har-check] 文件 12 个，请求 279 条
+   [har-check] host 分布: 127.0.0.1×279
+   [har-check] 非本地请求 0 条
+   [har-check] 结论 PASS：所有请求都只打到本地站点
+   校验 EXIT=0

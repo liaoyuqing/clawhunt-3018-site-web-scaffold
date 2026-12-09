@@ -1,0 +1,16 @@
+$ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\scripts\screenshots.mjs
+[shot] home           200  168027B  把场地，做成一张可被检索的产业网络
+[shot] about          200  115893B  从场地运营方，到产业资源连接平台
+[shot] spaces         200  82799B  空间与场地
+[shot] space-detail   200  72872B  青屿汇 · 主空间
+[shot] events         200  121098B  活动与对接会
+[shot] event-detail   200  85770B  产业链上下游对接日（示例）
+[shot] industries     200  95754B  按行业聚合的会员网络
+[shot] visit          200  94360B  预约一次空间参观
+[shot] join           200  92896B  申请成为会员企业
+[shot] privacy        200  116869B  我们如何处理你的数据
+[shot] server-error   200  62011B  这个页面暂时没能加载
+[shot] not-found      404  53040B  没有找到这个页面
+[shot] 共 12 张，目录 reports\screenshots
+
+EXIT=0

@@ -1,0 +1,114 @@
+{
+  "capturedAt": "2026-12-09T16:02:00.201Z",
+  "base": "http://127.0.0.1:3210",
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "label": "首页",
+      "status": 200,
+      "h1": "把场地，做成一张可被检索的产业网络",
+      "file": "reports/screenshots/home.png",
+      "bytes": 168027
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "label": "关于",
+      "status": 200,
+      "h1": "从场地运营方，到产业资源连接平台",
+      "file": "reports/screenshots/about.png",
+      "bytes": 115893
+    },
+    {
+      "id": "spaces",
+      "path": "/spaces",
+      "label": "空间",
+      "status": 200,
+      "h1": "空间与场地",
+      "file": "reports/screenshots/spaces.png",
+      "bytes": 82799
+    },
+    {
+      "id": "space-detail",
+      "path": "/spaces/cyan-isle-hub",
+      "label": "空间详情",
+      "status": 200,
+      "h1": "青屿汇 · 主空间",
+      "file": "reports/screenshots/space-detail.png",
+      "bytes": 72872
+    },
+    {
+      "id": "events",
+      "path": "/events",
+      "label": "活动",
+      "status": 200,
+      "h1": "活动与对接会",
+      "file": "reports/screenshots/events.png",
+      "bytes": 121098
+    },
+    {
+      "id": "event-detail",
+      "path": "/events/evt-2026-0312",
+      "label": "活动详情",
+      "status": 200,
+      "h1": "产业链上下游对接日（示例）",
+      "file": "reports/screenshots/event-detail.png",
+      "bytes": 85770
+    },
+    {
+      "id": "industries",
+      "path": "/industries",
+      "label": "产业",
+      "status": 200,
+      "h1": "按行业聚合的会员网络",
+      "file": "reports/screenshots/industries.png",
+      "bytes": 95754
+    },
+    {
+      "id": "visit",
+      "path": "/visit",
+      "label": "预约到访",
+      "status": 200,
+      "h1": "预约一次空间参观",
+      "file": "reports/screenshots/visit.png",
+      "bytes": 94360
+    },
+    {
+      "id": "join",
+      "path": "/join",
+      "label": "入会申请",
+      "status": 200,
+      "h1": "申请成为会员企业",
+      "file": "reports/screenshots/join.png",
+      "bytes": 92896
+    },
+    {
+      "id": "privacy",
+      "path": "/privacy",
+      "label": "隐私说明",
+      "status": 200,
+      "h1": "我们如何处理你的数据",
+      "file": "reports/screenshots/privacy.png",
+      "bytes": 116869
+    },
+    {
+      "id": "server-error",
+      "path": "/error-preview",
+      "label": "服务异常页",
+      "status": 200,
+      "h1": "这个页面暂时没能加载",
+      "file": "reports/screenshots/server-error.png",
+      "bytes": 62011
+    },
+    {
+      "id": "not-found",
+      "path": "/no-such-route-probe",
+      "label": "自定义 404",
+      "status": 404,
+      "h1": "没有找到这个页面",
+      "file": "reports/screenshots/not-found.png",
+      "bytes": 53040
+    }
+  ]
+}

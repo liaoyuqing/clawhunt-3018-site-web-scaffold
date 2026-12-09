@@ -1,0 +1,45 @@
+$ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\node_modules\next\dist\bin\next build
+  ▲ Next.js 14.2.15
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/18) ...
+   Generating static pages (4/18) 
+   Generating static pages (8/18) 
+   Generating static pages (13/18) 
+ ✓ Generating static pages (18/18)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    189 B          94.1 kB
+├ ○ /_not-found                          154 B          87.3 kB
+├ ○ /about                               154 B          87.3 kB
+├ ○ /error-preview                       189 B          94.1 kB
+├ ○ /events                              1.45 kB        95.4 kB
+├ ● /events/[id]                         189 B          94.1 kB
+├   ├ /events/evt-2026-0312
+├   ├ /events/evt-2026-0326
+├   └ /events/evt-2026-0410
+├ ○ /industries                          154 B          87.3 kB
+├ ○ /join                                154 B          87.3 kB
+├ ○ /privacy                             154 B          87.3 kB
+├ ○ /spaces                              189 B          94.1 kB
+├ ● /spaces/[slug]                       189 B          94.1 kB
+├   ├ /spaces/cyan-isle-hub
+├   ├ /spaces/lakeview-studio
+├   └ /spaces/north-yard-loft
+└ ○ /visit                               1.47 kB        88.6 kB
++ First Load JS shared by all            87.1 kB
+  ├ chunks/117-f13dc4f3b1ab72a0.js       31.6 kB
+  ├ chunks/fd9d1056-49ca28257eb7a92c.js  53.6 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)
+
+
+EXIT=0

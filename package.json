@@ -1,0 +1,35 @@
+{
+  "name": "site-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Member-space platform marketing site skeleton (Next.js 14 App Router, SSG-first)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint --max-warnings=0 && prettier --check \"**/*.{ts,tsx,json,md,css}\"",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md,css}\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "har:capture": "node scripts/capture-har.mjs",
+    "har:check": "node scripts/validate-har.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "20.16.11",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.15",
+    "prettier": "3.3.3",
+    "typescript": "5.6.3",
+    "vitest": "2.1.3"
+  }
+}

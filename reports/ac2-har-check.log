@@ -1,0 +1,7 @@
+$ E:\node-v26\node.exe E:\AI接单\Clawhunt-5\delivery\work\3018\site-web\scripts\validate-har.mjs
+[har-check] 文件 12 个，请求 279 条
+[har-check] host 分布: 127.0.0.1×279
+[har-check] 非本地请求 0 条
+[har-check] 结论 PASS：所有请求都只打到本地站点
+
+EXIT=0

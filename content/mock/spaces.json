@@ -1,0 +1,33 @@
+{
+  "site": "cyan-isle",
+  "updatedAt": "2026-03-01",
+  "items": [
+    {
+      "slug": "cyan-isle-hub",
+      "name": "青屿汇 · 主空间",
+      "district": "示例区 A 片区",
+      "areaSqm": 1800,
+      "capacity": 220,
+      "summary": "以路演厅与共享会客区为主，承接产业活动与会员日常办公。",
+      "tags": ["路演厅", "会客区", "可预约"]
+    },
+    {
+      "slug": "lakeview-studio",
+      "name": "湖景创作间",
+      "district": "示例区 B 片区",
+      "areaSqm": 420,
+      "capacity": 40,
+      "summary": "面向内容与设计团队的小型独立空间，含两间录音棚。",
+      "tags": ["独立空间", "录音棚"]
+    },
+    {
+      "slug": "north-yard-loft",
+      "name": "北院loft",
+      "district": "示例区 C 片区",
+      "areaSqm": 960,
+      "capacity": 120,
+      "summary": "挑高厂房改造空间，适合产品发布与行业展出。",
+      "tags": ["展陈", "发布活动"]
+    }
+  ]
+}
