@@ -1,52 +1,57 @@
 # CI run 记录（真实执行）
 
-工作流 `.github/workflows/ci.yml`，三个 job 并行，全部 `success`。下面两次 run 都是真实执行、都由本仓库 push 触发。
+工作流 `.github/workflows/ci.yml`，三个 job 并行。push / PR 到 main 即触发，历次 run 全部 `success`。
 
-## 主 run（当前 HEAD）
+## 本目录文件对应关系
+
+| 文件 | 内容 |
+| --- | --- |
+| `ci-job-lint.log` / `ci-job-test.log` / `ci-job-build.log` | run 48355849130（commit `b1040f7`）三个 job 的完整原始日志 |
+| `ci-run-48345420926.png` | run 48345420926（commit `3501379`）页面截图 |
+| `ci-run-48350131421.png` | run 48350131421（commit `1ad2cd8`）页面截图 |
+| `ci-run-summary.log` | 脚本抓取的 run 元数据与 job 结论表 |
+
+> 说明：每次 push 都会产生新的 run，因此「包含某次 run 日志的提交」必然晚于该 run 本身。这里选择固定记录 run 48355849130 的日志，并另外保存前两次 run 的页面截图。
+
+## run 48355849130（当前记录日志的 run）
 
 | 项 | 值 |
 | --- | --- |
-| 仓库 | https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold |
-| run 页面 | https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold/actions/runs/48350131421 |
-| run_id | 48350131421 |
-| 触发 | push 到 main，commit `1ad2cd864f7cd5d345e3a34617e4cf60d081db8f` |
-| 开始 / 结束 | 2026-12-09T16:31:32Z / 2026-12-09T16:32:11Z（39s） |
+| run 页面 | https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold/actions/runs/48355849130 |
+| 触发 | push 到 main，commit `b1040f70a8974019011a32f44124da88ddb92de0` |
+| 开始 / 结束 | 2026-12-09T16:58:49Z / 2026-12-09T16:59:37Z（48s） |
 | 整体结论 | success |
 
 | job | 结论 | 步骤（全部 success） |
 | --- | --- | --- |
 | lint | success | checkout → setup-node → install → eslint → typecheck |
 | test | success | checkout → setup-node → install → vitest |
-| build | success | checkout → setup-node → install → next build → 断言构建产物含 11 条路由 → 断言缺失环境变量时构建失败 |
+| build | success | checkout → setup-node → install → next build → 断言产物含 11 条路由 → 断言缺变量时构建失败 |
 
-日志关键行（原始日志见 `reports/ci/`）：
+日志关键行：
 
 | job | 关键行 |
 | --- | --- |
 | lint | `✔ No ESLint warnings or errors` |
-| test | `Test Files  5 passed (5)` |
-| build | `✓ Compiled successfully` / `Generating static pages (0/18)` / `[ac3] EXIT=1`（缺变量步骤按预期使构建失败即视为通过） |
+| test | `Test Files  5 passed (5)` / `Tests  29 passed (29)` |
+| build | `✓ Compiled successfully`、`[assert-build] prerender 路由总数: 15`、`[assert-build] 结论 PASS：11 条路由全部出现在构建产物中`、`[ac3] EXIT=1` |
 
-## 首次 run（初始导入）
+## 另两次 run
 
-| 项 | 值 |
-| --- | --- |
-| run 页面 | https://github.com/liaoyuqing/clawhunt-3018-site-web-scaffold/actions/runs/48345420926 |
-| run_id | 48345420926 |
-| 触发 | push 到 main，commit `35013795975620b0b31053ee6ee18a5e0aab0e28` |
-| 耗时 | 49s，整体 success（lint 43s / test 40s / build 44s） |
-
-该次 run 的页面截图与三 job 原始日志同样保存在 `reports/ci/`（`ci-run.png`、`ci-job-*.log`）。
+| run_id | commit | 耗时 | 结论 |
+| --- | --- | --- | --- |
+| 48345420926 | `3501379` | 49s（lint 43s / test 40s / build 44s） | success |
+| 48350131421 | `1ad2cd8` | 39s（lint 25s / test 21s / build 34s） | success |
 
 ## 复现
 
 ```bash
 gh run list --repo liaoyuqing/clawhunt-3018-site-web-scaffold
-gh run view 48350131421 --log
+gh run view 48355849130 --log
 ```
 
 ## 已知告警
 
-run 页面有 annotation 级 warning：`actions/checkout@v4` 与 `actions/setup-node@v4` 声明 Node 20，
+三次 run 页面均有 3 条 annotation 级 warning：`actions/checkout@v4` 与 `actions/setup-node@v4` 声明 Node 20，
 GitHub 托管 runner 已把它们强制跑在 Node 24 上并提示 Node 20 deprecated。这是 GitHub 对官方 action 版本的
-迁移提示，不影响任何步骤结论（三个 job 仍全部 success）；项目自身 `node-version: '20'` 的设置仍然生效。
+迁移提示，不影响任何步骤结论（三 job 仍全 success）；项目自身 `node-version: '20'` 设置仍然生效。
